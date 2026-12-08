@@ -1264,6 +1264,67 @@
       "nota": "RP 2,3,6,7,8,9, empenhado"
     },
     {
+      "indicador": "dbgg_pct_pib",
+      "valor": 83.7,
+      "data_referencia": "2026-10-31",
+      "fonte": "bcb_sgs:13762",
+      "data_coleta": "2026-12-01",
+      "tipo": "realizado"
+    },
+    {
+      "indicador": "dlsp_pct_pib",
+      "valor": 69.7,
+      "data_referencia": "2026-10-31",
+      "fonte": "bcb_sgs:4513",
+      "data_coleta": "2026-12-01",
+      "tipo": "realizado"
+    },
+    {
+      "indicador": "primario_gc_abaixo_linha_bi",
+      "valor": -43.996410000000004,
+      "data_referencia": "2026-10-31",
+      "fonte": "bcb_sgs:4639",
+      "data_coleta": "2026-12-01",
+      "tipo": "realizado",
+      "nota": "acumulado no ano"
+    },
+    {
+      "indicador": "despesas_discricionarias_bi",
+      "valor": 300.445539576,
+      "data_referencia": "2026-12-31",
+      "fonte": "siop:orcamentoBR",
+      "data_coleta": "2026-12-01",
+      "tipo": "projecao",
+      "nota": "RP 2,3,6,7,8,9, dotação atualizada"
+    },
+    {
+      "indicador": "despesas_discricionarias_empenhadas_bi",
+      "valor": 244.151368524,
+      "data_referencia": "2026-12-31",
+      "fonte": "siop:orcamentoBR",
+      "data_coleta": "2026-12-01",
+      "tipo": "realizado",
+      "nota": "RP 2,3,6,7,8,9, empenhado"
+    },
+    {
+      "indicador": "despesas_discricionarias_bi",
+      "valor": 311.615417946,
+      "data_referencia": "2026-12-31",
+      "fonte": "siop:orcamentoBR",
+      "data_coleta": "2026-12-08",
+      "tipo": "projecao",
+      "nota": "RP 2,3,6,7,8,9, dotação atualizada"
+    },
+    {
+      "indicador": "despesas_discricionarias_empenhadas_bi",
+      "valor": 267.095582915,
+      "data_referencia": "2026-12-31",
+      "fonte": "siop:orcamentoBR",
+      "data_coleta": "2026-12-08",
+      "tipo": "realizado",
+      "nota": "RP 2,3,6,7,8,9, empenhado"
+    },
+    {
       "indicador": "investimentos_ploa_bi",
       "valor": 55.310428721,
       "data_referencia": "2026-12-31",

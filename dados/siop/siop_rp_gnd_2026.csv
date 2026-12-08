@@ -1,26 +1,26 @@
 "exercicio";"rp_cod";"rp_desc";"gnd_cod";"gnd_desc";"ploa";"loa";"loa_mais_credito";"empenhado";"liquidado";"pago"
 2026;"0";"Financeira";"9";"Reserva de Contingência";35182872657;35301028685;34445830412;0;0;0
 2026;"2";"Primária discricionária, considerada no cálculo do RP";"9";"Reserva de Contingência";42052782297;1249276419;5972527;0;0;0
-2026;"0";"Financeira";"1";"Pessoal e Encargos Sociais";29659585596;29659538597;29686498402;26739604495;24444234001;21306894804
+2026;"0";"Financeira";"1";"Pessoal e Encargos Sociais";29659585596;29659538597;29686498402;26974968137;24982315317;23079155213
 2026;"0";"Financeira";"4";"Investimentos";0;0;7239016;0;0;0
 2026;"6";"Primária discricionária, decorrente de emendas individuais, considerada no cálculo do RP";"5";"Inversões Financeiras";0;2350000;3450000;3240896;3240896;3240896
-2026;"8";"Primária discricionária, decorrente de emendas de comissão permanente do SF, da CD e de comissão mista permanente do CN, considerada no cálculo do RP";"4";"Investimentos";0;5073416999;5206416999;4091426356;323673356;265885558
-2026;"1";"Primária obrigatória, considerada no cálculo do RP";"1";"Pessoal e Encargos Sociais";459884819324;459886019324;448418747649;432444694070;399654853682;356913434332
-2026;"2";"Primária discricionária, considerada no cálculo do RP";"5";"Inversões Financeiras";14128983356;13858324326;18874737341;17635657213;17314968412;16911288214
-2026;"1";"Primária obrigatória, considerada no cálculo do RP";"3";"Outras Despesas Correntes";2485266835093;2484116245714;2527009927315;2441726669730;2136187945837;2129489402878
-2026;"2";"Primária discricionária, considerada no cálculo do RP";"4";"Investimentos";10244828713;20091740069;15046312437;10034318357;3645753434;3401197932
-2026;"0";"Financeira";"2";"Juros e Encargos da Dívida";643939797050;643939797050;643939797050;533638560704;528937828492;528937828492
-2026;"7";"Primária discricionária, decorrente de emendas de bancada estadual, considerada no cálculo do RP";"3";"Outras Despesas Correntes";0;7241750091;7340326947;6295083276;4876506046;4849249092
-2026;"2";"Primária discricionária, considerada no cálculo do RP";"3";"Outras Despesas Correntes";123714244197;121011568250;162482111382;132138696400;110549320374;107413315812
-2026;"7";"Primária discricionária, decorrente de emendas de bancada estadual, considerada no cálculo do RP";"4";"Investimentos";0;3983561528;3884984672;1448482036;294335053;129290724
+2026;"8";"Primária discricionária, decorrente de emendas de comissão permanente do SF, da CD e de comissão mista permanente do CN, considerada no cálculo do RP";"4";"Investimentos";0;5073416999;5208198881;4264516231;339611892;271625892
+2026;"1";"Primária obrigatória, considerada no cálculo do RP";"1";"Pessoal e Encargos Sociais";459884819324;459886019324;447577631897;434652012365;402071115031;391471756764
+2026;"2";"Primária discricionária, considerada no cálculo do RP";"5";"Inversões Financeiras";14128983356;13858324326;18874565265;18320929731;17466306041;17466306041
+2026;"1";"Primária obrigatória, considerada no cálculo do RP";"3";"Outras Despesas Correntes";2485266835093;2484116245714;2532996316985;2448663802510;2228869976494;2223475962085
+2026;"2";"Primária discricionária, considerada no cálculo do RP";"4";"Investimentos";10244828713;20091740069;14948853814;11859451053;3853490473;3614181598
+2026;"0";"Financeira";"2";"Juros e Encargos da Dívida";643939797050;643939797050;643939797050;533928871633;529825130785;529825130785
+2026;"7";"Primária discricionária, decorrente de emendas de bancada estadual, considerada no cálculo do RP";"3";"Outras Despesas Correntes";0;7241750091;7342359312;6331558166;4883164089;4856857722
+2026;"2";"Primária discricionária, considerada no cálculo do RP";"3";"Outras Despesas Correntes";123714244197;121011568250;173917061464;148994630178;120737794134;112869797990
+2026;"7";"Primária discricionária, decorrente de emendas de bancada estadual, considerada no cálculo do RP";"4";"Investimentos";0;3983561528;3882952307;1444463138;305682431;129811953
 2026;"1";"Primária obrigatória, considerada no cálculo do RP";"5";"Inversões Financeiras";3279871478;3279871478;3279871478;3203168240;3203168238;3203168238
-2026;"3";"Primária discricionária, PAC, considerada no cálculo do RP";"3";"Outras Despesas Correntes";5905431124;5696896667;6979159650;6210411564;4978350905;4836790593
-2026;"0";"Financeira";"6";"Amortização da Dívida";2220511416421;2220511416421;2220511416421;1884176729140;1856635386177;1856635386177
-2026;"0";"Financeira";"5";"Inversões Financeiras";205238158582;205150268554;319409740923;295758331857;239127151392;239076223191
-2026;"0";"Financeira";"3";"Outras Despesas Correntes";2130018631;2130018631;2170509195;842116391;829809936;829797297
-2026;"6";"Primária discricionária, decorrente de emendas individuais, considerada no cálculo do RP";"4";"Investimentos";0;9543865125;9430227054;7986254709;6373612380;6306366228
-2026;"3";"Primária discricionária, PAC, considerada no cálculo do RP";"4";"Investimentos";41073069214;38135847352;45262855908;34799292385;23012609243;22454669616
-2026;"1";"Primária obrigatória, considerada no cálculo do RP";"4";"Investimentos";3992530794;3992530794;4923479098;4529410960;2617831704;2337326132
-2026;"8";"Primária discricionária, decorrente de emendas de comissão permanente do SF, da CD e de comissão mista permanente do CN, considerada no cálculo do RP";"3";"Outras Despesas Correntes";0;7041833001;6908833001;6105303371;5278146736;5265445837
-2026;"3";"Primária discricionária, PAC, considerada no cálculo do RP";"5";"Inversões Financeiras";5950711785;6412874782;1892903570;1192709445;1152920744;1150791344
-2026;"6";"Primária discricionária, decorrente de emendas individuais, considerada no cálculo do RP";"3";"Outras Despesas Correntes";0;17014710017;17127248088;16210492516;12969443264;12728740394
+2026;"3";"Primária discricionária, PAC, considerada no cálculo do RP";"3";"Outras Despesas Correntes";5905431124;5696896667;6975700255;6643038495;5131454138;4972827542
+2026;"0";"Financeira";"6";"Amortização da Dívida";2220511416421;2220511416421;2220511416421;1884707472569;1860591533048;1860591533048
+2026;"0";"Financeira";"5";"Inversões Financeiras";205238158582;205150268554;319568941835;300834336311;245908721394;245897422999
+2026;"0";"Financeira";"3";"Outras Despesas Correntes";2130018631;2130018631;2191656605;880397429;868123770;868111131
+2026;"6";"Primária discricionária, decorrente de emendas individuais, considerada no cálculo do RP";"4";"Investimentos";0;9543865125;9364713362;8145195181;6472332467;6395554515
+2026;"3";"Primária discricionária, PAC, considerada no cálculo do RP";"4";"Investimentos";41073069214;38135847352;45117315303;37402626802;23692600273;23206473878
+2026;"1";"Primária obrigatória, considerada no cálculo do RP";"4";"Investimentos";3992530794;3992530794;4922689998;4613918856;2976721883;2446381885
+2026;"8";"Primária discricionária, decorrente de emendas de comissão permanente do SF, da CD e de comissão mista permanente do CN, considerada no cálculo do RP";"3";"Outras Despesas Correntes";0;7041833001;6907051119;6193226417;5343995751;5296165615
+2026;"3";"Primária discricionária, PAC, considerada no cálculo do RP";"5";"Inversões Financeiras";5950711785;6412874782;1874462557;1196899183;1152920744;1152920744
+2026;"6";"Primária discricionária, decorrente de emendas individuais, considerada no cálculo do RP";"3";"Outras Despesas Correntes";0;17014710017;17192761780;16295807444;13744650724;13633599488

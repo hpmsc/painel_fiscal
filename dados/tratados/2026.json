@@ -1305,6 +1305,24 @@
       "data_coleta": "2026-12-01",
       "tipo": "realizado",
       "nota": "RP 2,3,6,7,8,9, empenhado"
+    },
+    {
+      "indicador": "despesas_discricionarias_bi",
+      "valor": 311.615417946,
+      "data_referencia": "2026-12-31",
+      "fonte": "siop:orcamentoBR",
+      "data_coleta": "2026-12-08",
+      "tipo": "projecao",
+      "nota": "RP 2,3,6,7,8,9, dotação atualizada"
+    },
+    {
+      "indicador": "despesas_discricionarias_empenhadas_bi",
+      "valor": 267.095582915,
+      "data_referencia": "2026-12-31",
+      "fonte": "siop:orcamentoBR",
+      "data_coleta": "2026-12-08",
+      "tipo": "realizado",
+      "nota": "RP 2,3,6,7,8,9, empenhado"
     }
   ]
 }
